@@ -63,4 +63,10 @@ CREATE TABLE kapcsolat_uzenetek (
     megvalaszolva TINYINT(1) NOT NULL DEFAULT 0,
     letrehozva DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+INSERT INTO szolgaltatasok (nev, rovid_leiras, leiras, alap_ar, akcios_ar, becsult_ora, kiemelt, sorrend) VALUES
+('Külső-belső prémium tisztítás', 'Alapos külső mosás és teljes belső tér takarítás', 'Részletes külső tisztítás, felniápolás, porszívózás, műanyag- és kárpittisztítás.', 25000, NULL, 3.00, 1, 1),
+('Többlépcsős polírozás', 'Karcok és hologramok eltüntetése a mély fényért', 'Fényezésdekontaminálás után több lépcsős gépi polírozás a maximális fényesség érdekében.', 65000, NULL, 10.00, 1, 2),
+('Kerámia bevonat', 'Tartós védelem a fényezésnek és könnyebb tisztíthatóság', 'Professzionális kerámia bevonat felvitele a hosszú távú UV-, vegyszer- és karcállóságért.', 95000, NULL, 12.00, 1, 3),
+('Bőrápolás', 'Bőrülések és bőrborítások tisztítása, táplálása és védelme', 'Kíméletes bőrtisztítás és hidratáló ápolás a gyári, matt felület megőrzésével.', 20000, NULL, 2.50, 0, 4),
+('Motortér-tisztítás', 'Szakszerű motortér-ápolás és konzerválás', 'Motortér zsírtalanítása, tisztítása és műanyagfelületek ápolása.', 15000, NULL, 1.50, 0, 5);
 
