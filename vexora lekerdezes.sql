@@ -60,7 +60,6 @@ CREATE TABLE kapcsolat_uzenetek (
 
 	 
 	 
-);
 INSERT INTO szolgaltatasok (nev, rovid_leiras, leiras, alap_ar, akcios_ar, becsult_ora, sorrend) VALUES
 ('Utastér porszívózása', 'Utastér', NULL, 3500, NULL, 0.42, 1),
 ('Műszerfal és középkonzol tisztítása', 'Utastér', NULL, 2500, NULL, 0.33, 2),
